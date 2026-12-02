@@ -27,7 +27,7 @@ export function Projects({ s, creating }: { s: Snapshot; creating: boolean }) {
         title="프로젝트"
         right={
           <>
-            <button className="btn small" onClick={() => downloadExcel(s)} disabled={s.tasks.length === 0}>
+            <button className="btn small" onClick={() => void downloadExcel(s)} disabled={s.tasks.length === 0}>
               엑셀
             </button>
             <button className="btn small primary" onClick={() => setOpen(true)}>

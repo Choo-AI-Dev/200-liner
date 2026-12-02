@@ -127,7 +127,7 @@ export function Settings({ s }: { s: Snapshot }) {
       <section className="card form">
         <h3 className="sec-title">내보내기·백업</h3>
         <div className="row-gap">
-          <button className="btn primary" onClick={() => downloadExcel(s)} disabled={s.tasks.length === 0}>
+          <button className="btn primary" onClick={() => void downloadExcel(s)} disabled={s.tasks.length === 0}>
             엑셀로 내려받기 (.xlsx)
           </button>
           <button className="btn" onClick={download}>
@@ -138,7 +138,7 @@ export function Settings({ s }: { s: Snapshot }) {
           </button>
           <input ref={file} type="file" accept="application/json,.json" hidden onChange={(e) => e.target.files?.[0] && void upload(e.target.files[0])} />
         </div>
-        <p className="hint">엑셀에는 업무(한 업무 = 한 줄), 프로젝트 요약, 회의록·노트 시트가 들어갑니다. 보기·보고용이라 엑셀에서 고친 내용은 앱으로 다시 들어오지 않습니다.</p>
+        <p className="hint">엑셀에는 요약, 업무(한 업무 = 한 줄), 타임라인(날짜별 막대), 회의록 시트가 들어갑니다. 보기·보고용이라 엑셀에서 고친 내용은 앱으로 다시 들어오지 않습니다.</p>
         <p className="hint">구글 드라이브에서 앱 연결을 해제하면 앱 전용 폴더도 함께 지워집니다. 가끔 내보내기로 따로 보관하세요.</p>
       </section>
 

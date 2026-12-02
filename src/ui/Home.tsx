@@ -134,7 +134,7 @@ function LineMeter({ s }: { s: Snapshot }) {
         <div className="bar-fill" style={{ width: `${Math.min(100, (lines / LINE_LIMIT) * 100)}%`, background: over ? 'var(--risk)' : 'var(--accent)' }} />
       </div>
       {over && <small>200줄을 넘었습니다. 끝난 업무는 완료로 바꾸고, 비슷한 업무는 하나로 묶어 보세요.</small>}
-      <button className="link small meter-link" onClick={() => downloadExcel(s)}>
+      <button className="link small meter-link" onClick={() => void downloadExcel(s)}>
         엑셀로 내려받기
       </button>
     </div>
