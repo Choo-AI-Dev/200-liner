@@ -26,7 +26,6 @@ jobs:
       - run: npm install
       - run: npm test
       - run: npm run typecheck
-        continue-on-error: true # 화면 코드 타입 검사는 참고용 (실패해도 배포는 진행)
       - run: npm run build
         env:
           GOOGLE_CLIENT_ID: ${{ vars.GOOGLE_CLIENT_ID }}
