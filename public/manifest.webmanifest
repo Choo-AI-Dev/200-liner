@@ -1,0 +1,16 @@
+{
+  "name": "200 라이너 — 모든 업무를 200줄 안에",
+  "short_name": "200 라이너",
+  "description": "모든 업무를 200줄 안에 정리하는 혼자 쓰는 업무·일정 관리 앱",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7f9",
+  "theme_color": "#2f6fdb",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
